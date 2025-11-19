@@ -32,7 +32,7 @@
                 <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
                 <input id="email" type="email" name="email" value="{{ old('email') }}" required autofocus
                     class="w-full rounded-md border border-gray-300 px-3 py-2 focus:border-indigo-500 focus:ring focus:ring-indigo-200 focus:ring-opacity-50"
-                    placeholder="you@example.com">
+                    placeholder="Masukan Email Anda">
                 @error('email')
                     <p class="mt-2 text-sm text-red-600">{{ $message }}</p>
                 @enderror
@@ -42,7 +42,7 @@
                 <label for="password" class="block text-sm font-medium text-gray-700 mb-1">Password</label>
                 <input id="password" type="password" name="password" required
                     class="w-full rounded-md border border-gray-300 px-3 py-2 focus:border-indigo-500 focus:ring focus:ring-indigo-200 focus:ring-opacity-50"
-                    placeholder="••••••••">
+                    placeholder="Masukan Password Anda">
                 @error('password')
                     <p class="mt-2 text-sm text-red-600">{{ $message }}</p>
                 @enderror
@@ -53,7 +53,7 @@
                     <input type="checkbox" name="remember"
                         class="rounded border-gray-300 text-indigo-600 focus:ring-indigo-500"
                         {{ old('remember') ? 'checked' : '' }}>
-                    <span>Remember me</span>
+                    <span>Ingat Saya</span>
                 </label>
 
                 @if (Route::has('password.request'))
@@ -65,14 +65,14 @@
 
             <button type="submit"
                 class="w-full flex justify-center py-2 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-500 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 transition-colors">
-                Sign In
+                Masuk
             </button>
         </form>
 
         <p class="mt-6 text-center text-sm text-gray-600">
-            Don't have an account?
+            Tidak Punya Akun?
             @if (Route::has('register'))
-                <a href="{{ route('register') }}" class="text-indigo-600 hover:text-indigo-500">Register</a>
+                <a href="{{ route('register') }}" class="text-indigo-600 hover:text-indigo-500">Daftar</a>
             @endif
         </p>
     </div>
